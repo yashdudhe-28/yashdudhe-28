@@ -11,7 +11,7 @@
   <a href="https://github.com/yashdudhe-28" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" width="50"/>
   </a>
-  <a href="https://yashd-portfolio.vercel.app/" target="_blank">
+  <a href="https://yash-dudhe-portfolio.netlify.app/" target="_blank">
     <img src="https://skillicons.dev/icons?i=vercel" width="50"/>
   </a>
 </p>
