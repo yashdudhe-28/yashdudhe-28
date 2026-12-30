@@ -1,0 +1,29 @@
+{
+  "username": "yashdudhe-28",
+  "name": "Yash Dudhe",
+  "tagline": "CODE. BUILD. SHIP.",
+  "_tagline_note": "Placeholder tagline: change it to anything you like, then run python3 build.py",
+  "pills": ["PYTHON", "REACT", "FLASK", "C++"],
+  "contacts": [
+    {"label": "LINKEDIN", "value": "in/yash-dudhe", "url": "https://www.linkedin.com/in/yash-dudhe"},
+    {"label": "EMAIL", "value": "dudheyash28@gmail.com", "url": "mailto:dudheyash28@gmail.com"},
+    {"label": "GITHUB", "value": "yashdudhe-28", "url": "https://github.com/yashdudhe-28"},
+    {"label": "PORTFOLIO", "value": "yash-dudhe-portfolio.netlify.app", "url": "https://yash-dudhe-portfolio.netlify.app/"}
+  ],
+  "achievements": [["Galaxy Brain", "default"], ["Galaxy Brain", "bronze"], ["Pair Extraordinaire", "default"], ["Quickdraw", "default"], ["YOLO", "default"]],
+  "stack": [
+    ["Languages", [["C","C"],["C++","CPP"],["Python","Python"],["JavaScript","JavaScript"],["TypeScript","TypeScript"],["Java","Java"]]],
+    ["Frontend", [["HTML","HTML"],["CSS","CSS"],["Tailwind CSS","TailwindCSS"],["React","React"]]],
+    ["Backend / Tools", [["Flask","Flask"],["Django","Django"],["Firebase","Firebase"],["MySQL","MySQL"],["Git","Git"],["GitHub","Github"],["Netlify","Netlify"],["Vercel","Vercel"],["Supabase","Supabase"]]]
+  ],
+  "connect": [
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/yash-dudhe"},
+    {"label": "Mail", "url": "mailto:dudheyash28@gmail.com"},
+    {"label": "GitHub", "url": "https://github.com/yashdudhe-28"},
+    {"label": "Portfolio", "url": "https://yashd-portfolio.vercel.app/"}
+  ],
+  "exclude_repos": [],
+  "projects": [],
+  "featured": [],
+  "featured_count": 4
+}
